@@ -16,5 +16,9 @@ namespace App_For_Practice
         {
             Console.WriteLine(s);
         }
+        static void greetWhite() 
+        {
+            Console.WriteLine("hello white");
+        }
     }
 }
