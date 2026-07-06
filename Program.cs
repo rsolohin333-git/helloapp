@@ -11,6 +11,8 @@ namespace App_For_Practice
         static void Main(string[] args)
         {
             Print("hello everyone");
+            greetWhite();
+            greetBlack();
         }
         static void Print(string s)
         {
