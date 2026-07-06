@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace App_For_Practice
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Print("hello");
+        }
+        static void Print(string s)
+        {
+            Console.WriteLine(s);
+        }
+    }
+}
