@@ -10,7 +10,7 @@ namespace App_For_Practice
     {
         static void Main(string[] args)
         {
-            Print("hello");
+            Print("hello everyone");
         }
         static void Print(string s)
         {
